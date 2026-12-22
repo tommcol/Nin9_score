@@ -1,0 +1,8 @@
+# Consignes permanentes
+Lire STATUS.md au démarrage; consulter PROJECT.md, ROADMAP.md et DECISIONS.md uniquement selon la mission. Vérifier branche et état réel avant modification. Ne pas confondre Nine Scores et Cap Zéro.
+Rechercher précisément les fonctions et fichiers; éviter les lectures intégrales répétées, sorties volumineuses et raisonnements redondants. Réutiliser les résultats encore valides, composants et scripts existants. Charger uniquement les skills pertinents. Préférer les modifications ciblées et les scripts déterministes pour les tâches répétitives.
+Tests ciblés puis contrôles généraux proportionnés au risque. Ne jamais sacrifier qualité, sécurité ou fiabilité. Préserver données, fonctionnalités, règles et direction artistique. Corriger les anomalies dans le périmètre. Respecter les branches et procédures de publication; aucune suppression irréversible ni dépense sans autorisation.
+Avant tout nouvel outil, rechercher les solutions existantes (documentation officielle, GitHub, communautés); vérifier maintenance, licence, sécurité, dépendances, compatibilité et efficacité. Ne pas dupliquer les outils.
+En fin de mission, mettre à jour STATUS.md (changements, tests réellement exécutés, problèmes, prochaine action), DECISIONS.md pour les décisions validées et ROADMAP.md si le plan change. Ne pas dupliquer les informations. Ne jamais inventer des mesures de tokens.
+Communiquer en français, brièvement, pour écoute audio, sans code sauf demande. Signaler les limites et décisions nécessitant validation.
+Ce dépôt est public : ne jamais inscrire de secrets ni de données personnelles dans les documents.
